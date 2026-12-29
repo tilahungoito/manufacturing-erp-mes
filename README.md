@@ -83,4 +83,4 @@ Each phase is scoped to be usable on its own.
 
 Architected the platform and wrote the blueprint (domain model, service-layer engines, API layer, security / testing / deployment strategy and roadmap), and built the Django implementation and the Next.js client.
 
-**Contact:** [Tilahun Goitom](https://github.com/tilahungoito) · [Portfolio](https://tilahungoitomg.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/tilahun-goitom-559401302/) · [Email](mailto:tilahun1goitomg@gmail.com)
+**Contact:** [Tilahun Goitom](https://github.com/tilahungoito) · [Portfolio](https://tilahun.pro.et) · [LinkedIn](https://www.linkedin.com/in/tilahun-goitom-559401302/) · [Email](mailto:tilahun1goitomg@gmail.com)
